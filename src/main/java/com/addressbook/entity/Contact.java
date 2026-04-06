@@ -1,8 +1,3 @@
-/**
- * AddressBookSystem UC1
- * Create a Contact class for add a contact details to AddressBookSystem
- */
-
 package com.addressbook.entity;
 
 import jakarta.persistence.*;
@@ -10,20 +5,29 @@ import jakarta.persistence.*;
 @Entity
 @Table(name = "contacts")
 public class Contact {
-	
+
 	@Id
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
 	private Long id;
+	@Column(nullable = false)
 	private String firstName;
+	@Column(nullable = false)
 	private String lastName;
+	@Column(nullable = false)
 	private String address;
+	@Column(nullable = false)
 	private String city;
+	@Column(nullable = false)
 	private String state;
+	@Column(nullable = false)
 	private String zip;
+	@Column(nullable = false)
 	private String phoneNumber;
+	@Column(nullable = false)
 	private String email;
-	
-	public Contact() {}
+
+	public Contact() {
+	}
 
 	public Contact(String firstName, String lastName, String address, String city, String state, String zip,
 			String phoneNumber, String email) {
@@ -37,19 +41,19 @@ public class Contact {
 		this.email = email;
 	}
 
-	public String getFirst_name() {
+	public String getFirstName() {
 		return firstName;
 	}
 
-	public void setFirst_name(String firstName) {
+	public void setFirstName(String firstName) {
 		this.firstName = firstName;
 	}
 
-	public String getLast_name() {
+	public String getLastName() {
 		return lastName;
 	}
 
-	public void setLast_name(String lastName) {
+	public void setLastName(String lastName) {
 		this.lastName = lastName;
 	}
 
@@ -85,11 +89,11 @@ public class Contact {
 		this.zip = zip;
 	}
 
-	public String getPhone_number() {
+	public String getPhoneNumber() {
 		return phoneNumber;
 	}
 
-	public void setPhone_number(String phoneNumber) {
+	public void setPhoneNumber(String phoneNumber) {
 		this.phoneNumber = phoneNumber;
 	}
 
@@ -101,12 +105,6 @@ public class Contact {
 		this.email = email;
 	}
 
-	public Long getId() {
-		return id;
-	}
-
-	public void setId(Long id) {
-		this.id = id;
-	}
 	
+
 }

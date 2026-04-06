@@ -1,6 +1,6 @@
-package com.addressbook.dto;
+package com.addressbook.dto.request;
 
-public class ContactDTO {
+public class ContactRequestDTO {
 
 	private String firstName;
 	private String lastName;
@@ -11,22 +11,35 @@ public class ContactDTO {
 	private String phoneNumber;
 	private String email;
 
-	public ContactDTO() {
+	public ContactRequestDTO() {
 	}
 
-	public String getFirst_name() {
+	public ContactRequestDTO(String firstName, String lastName, String address, String city, String state, String zip,
+			String phoneNumber, String email) {
+		super();
+		this.firstName = firstName;
+		this.lastName = lastName;
+		this.address = address;
+		this.city = city;
+		this.state = state;
+		this.zip = zip;
+		this.phoneNumber = phoneNumber;
+		this.email = email;
+	}
+
+	public String getFirstName() {
 		return firstName;
 	}
 
-	public void setFirst_name(String firstName) {
+	public void setFirstName(String firstName) {
 		this.firstName = firstName;
 	}
 
-	public String getLast_name() {
+	public String getLastName() {
 		return lastName;
 	}
 
-	public void setLast_name(String lastName) {
+	public void setLastName(String lastName) {
 		this.lastName = lastName;
 	}
 
@@ -62,11 +75,11 @@ public class ContactDTO {
 		this.zip = zip;
 	}
 
-	public String getPhone_number() {
+	public String getPhoneNumber() {
 		return phoneNumber;
 	}
 
-	public void setPhone_number(String phoneNumber) {
+	public void setPhoneNumber(String phoneNumber) {
 		this.phoneNumber = phoneNumber;
 	}
 
@@ -77,6 +90,7 @@ public class ContactDTO {
 	public void setEmail(String email) {
 		this.email = email;
 	}
+
 	
-	
+
 }

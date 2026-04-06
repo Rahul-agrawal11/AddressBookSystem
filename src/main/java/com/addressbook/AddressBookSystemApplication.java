@@ -9,5 +9,4 @@ public class AddressBookSystemApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(AddressBookSystemApplication.class, args);
 	}
-
 }
